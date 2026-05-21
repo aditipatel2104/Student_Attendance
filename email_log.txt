@@ -1,0 +1,115 @@
+2026-02-05 06:04:34 - Email to: patelesha2408@gmail.com - Success: NO - Error: Email sending failed
+2026-02-05 06:10:49 - Email to: patelesha2408@gmail.com - Success: NO - Error: Email sending failed
+2026-02-05 06:10:51 - Email to: patelesha2408@gmail.com - Success: NO - Error: Email sending failed
+2026-02-05 06:22:22 - Email to: patelesha2408@gmail.com - Success: NO - Error: Email sending failed
+2026-02-05 19:34:47 - Email to: patelesha2408@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-05 19:34:47 - Email to: patelesha2408@gmail.com - Success: NO - Error: SMTP credentials not configured. Please update email_config.php
+2026-02-05 19:34:47 - Email to: patelesha2408@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-05 19:34:58 - Email to: patelesha2408@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-05 19:34:58 - Email to: patelesha2408@gmail.com - Success: NO - Error: SMTP credentials not configured. Please update email_config.php
+2026-02-05 19:34:58 - Email to: patelesha2408@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-05 19:35:11 - Email to: darshit.620g@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-05 19:35:11 - Email to: darshit.620g@gmail.com - Success: NO - Error: SMTP credentials not configured. Please update email_config.php
+2026-02-05 19:35:11 - Email to: darshit.620g@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-05 19:41:51 - Email to: darshit.620g@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-05 19:41:51 - Email to: darshit.620g@gmail.com - Success: NO - Error: SMTP credentials not configured. Please update email_config.php
+2026-02-05 19:41:51 - Email to: darshit.620g@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-05 19:44:03 - Email to: patelesha2408@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-05 19:44:05 - Email to: patelesha2408@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-05 19:44:05 - Email to: patelesha2408@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-05 19:44:13 - Email to: darshit.620g@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-05 19:44:14 - Email to: darshit.620g@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-05 19:44:14 - Email to: darshit.620g@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-05 19:45:58 - Email to: darshit.620g@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-05 19:45:59 - Email to: darshit.620g@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-05 19:45:59 - Email to: darshit.620g@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 06:46:43 - Email to: patelesha2408@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 06:46:54 - Email to: patelesha2408@gmail.com - Success: NO - Error: Failed to connect to SMTP server: php_network_getaddresses: getaddrinfo failed: No such host is known.  (0)
+2026-02-06 06:46:54 - Email to: patelesha2408@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 06:46:54 - Email to: patelesha2408@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 06:47:05 - Email to: patelesha2408@gmail.com - Success: NO - Error: Failed to connect to SMTP server: php_network_getaddresses: getaddrinfo failed: No such host is known.  (0)
+2026-02-06 06:47:05 - Email to: patelesha2408@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 14:32:04 - Email to: patelesha2408@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 14:32:05 - Email to: patelesha2408@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-06 14:32:05 - Email to: patelesha2408@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 14:39:42 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 14:39:44 - Email to: patelesha906@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-06 14:39:44 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 14:45:29 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 14:45:30 - Email to: patelesha906@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-06 14:45:30 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 14:45:30 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 14:45:31 - Email to: patelesha906@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-06 14:45:31 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 14:49:57 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 14:49:59 - Email to: patelesha906@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-06 14:49:59 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 14:52:07 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 14:52:08 - Email to: patelesha906@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-06 14:52:08 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 14:52:33 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 14:52:34 - Email to: patelesha906@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-06 14:52:34 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 15:00:54 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 15:00:55 - Email to: patelesha906@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-06 15:00:55 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 15:01:26 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 15:01:28 - Email to: patelesha906@gmail.com - Success: NO - Error: SMTP authentication failed
+2026-02-06 15:01:28 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 15:36:36 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 15:36:38 - Email to: patelesha906@gmail.com - Success: NO - Error: TLS encryption failed - SSL/TLS issue
+2026-02-06 15:36:38 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 15:37:30 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 15:37:31 - Email to: patelesha906@gmail.com - Success: NO - Error: TLS encryption failed - SSL/TLS issue
+2026-02-06 15:37:31 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-06 15:41:56 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-06 15:41:56 - Email to: patelesha906@gmail.com - Success: NO - Error: TLS encryption failed - SSL/TLS issue
+2026-02-06 15:41:56 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-07 06:43:12 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-07 06:43:12 - Email to: patelesha906@gmail.com - Success: NO - Error: PHPMailer not installed. Please run install_phpmailer_now.php
+2026-02-07 06:43:12 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-07 06:43:24 - Email to: darshit.620g@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-07 06:43:24 - Email to: darshit.620g@gmail.com - Success: NO - Error: PHPMailer not installed. Please run install_phpmailer_now.php
+2026-02-07 06:43:24 - Email to: darshit.620g@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-07 07:01:18 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-07 07:01:18 - Email to: patelesha906@gmail.com - Success: NO - Error: PHPMailer not installed. Please run install_phpmailer_now.php
+2026-02-07 07:01:18 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-07 07:02:16 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-07 07:02:16 - Email to: patelesha906@gmail.com - Success: NO - Error: PHPMailer not installed. Please run install_phpmailer_now.php
+2026-02-07 07:02:16 - Email to: patelesha906@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-07 07:16:16 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-07 07:16:21 - Email to: patelesha906@gmail.com - Success: YES - Error: Email sent successfully via PHPMailer
+2026-02-07 07:16:21 - Email to: patelesha906@gmail.com - Success: YES - Error: OTP sent successfully
+2026-02-07 07:20:02 - Email to: shreyapatel01024@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-07 07:20:06 - Email to: shreyapatel01024@gmail.com - Success: YES - Error: Email sent successfully via PHPMailer
+2026-02-07 07:20:06 - Email to: shreyapatel01024@gmail.com - Success: YES - Error: OTP sent successfully
+2026-02-11 15:19:39 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-11 15:19:45 - Email to: patelesha906@gmail.com - Success: YES - Error: Email sent successfully via PHPMailer
+2026-02-11 15:19:45 - Email to: patelesha906@gmail.com - Success: YES - Error: OTP sent successfully
+2026-02-14 08:57:11 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-14 08:57:16 - Email to: patelesha906@gmail.com - Success: YES - Error: Email sent successfully via PHPMailer
+2026-02-14 08:57:16 - Email to: patelesha906@gmail.com - Success: YES - Error: OTP sent successfully
+2026-02-14 09:03:54 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-14 09:03:59 - Email to: patelesha906@gmail.com - Success: YES - Error: Email sent successfully via PHPMailer
+2026-02-14 09:03:59 - Email to: patelesha906@gmail.com - Success: YES - Error: OTP sent successfully
+2026-02-16 15:55:12 - Email to: darshit.620g@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-16 15:55:17 - Email to: darshit.620g@gmail.com - Success: YES - Error: Email sent successfully via PHPMailer
+2026-02-16 15:55:17 - Email to: darshit.620g@gmail.com - Success: YES - Error: OTP sent successfully
+2026-02-17 07:53:34 - Email to: aditipatel90725@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-17 07:53:45 - Email to: aditipatel90725@gmail.com - Success: NO - Error: PHPMailer Error: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+2026-02-17 07:53:45 - Email to: aditipatel90725@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-17 08:02:04 - Email to: aditipatel90725@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-17 08:02:12 - Email to: aditipatel90725@gmail.com - Success: YES - Error: Email sent successfully via PHPMailer
+2026-02-17 08:02:12 - Email to: aditipatel90725@gmail.com - Success: YES - Error: OTP sent successfully
+2026-02-17 08:12:25 - Email to: aditipatel90725@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-17 08:12:37 - Email to: aditipatel90725@gmail.com - Success: NO - Error: PHPMailer Error: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+2026-02-17 08:12:37 - Email to: aditipatel90725@gmail.com - Success: NO - Error: Failed to send OTP
+2026-02-17 08:12:51 - Email to: aditipatel90725@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-17 08:12:59 - Email to: aditipatel90725@gmail.com - Success: YES - Error: Email sent successfully via PHPMailer
+2026-02-17 08:12:59 - Email to: aditipatel90725@gmail.com - Success: YES - Error: OTP sent successfully
+2026-02-26 15:32:18 - Email to: darshit.620g@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-02-26 15:32:23 - Email to: darshit.620g@gmail.com - Success: YES - Error: Email sent successfully via PHPMailer
+2026-02-26 15:32:23 - Email to: darshit.620g@gmail.com - Success: YES - Error: OTP sent successfully
+2026-03-17 11:50:48 - Email to: patelesha906@gmail.com - Success: NO - Error: Attempting to send OTP
+2026-03-17 11:50:54 - Email to: patelesha906@gmail.com - Success: YES - Error: Email sent successfully via PHPMailer
+2026-03-17 11:50:54 - Email to: patelesha906@gmail.com - Success: YES - Error: OTP sent successfully
